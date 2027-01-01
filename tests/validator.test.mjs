@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {hash,canonical,audit,validateMetadata,exportCore} from '../validator.mjs';
+const bytes=new TextEncoder().encode('abc');const media=new File([new Uint8Array([137,80,78,71,13,10,26,10])],'sample.png',{type:'image/png'});const valid={name:'Test',description:'Description',image:'sample.png',attributes:[{trait_type:'Type',value:'Demo'}]};
+test('known SHA256',async()=>assert.equal(await hash(bytes),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'));
+test('metadata hash canonicalizes object keys',()=>assert.equal(canonical({a:1,b:2}),canonical({b:2,a:1})));
+test('missing required field',()=>assert(validateMetadata({name:'a'}).filter(d=>d.code==='REQUIRED').length===2));
+test('unknown local media',()=>assert(validateMetadata(valid).some(d=>d.code==='MEDIA_MISSING')));
+test('malformed file JSON',async()=>assert.equal((await audit([{name:'bad.json',content:'{'}],[])).summary.errors,1));
+test('duplicate content & name & file',async()=>{const r=await audit([{name:'a',content:valid},{name:'b',content:valid}],[media]);assert.deepEqual(r.rows[1].diagnostics.map(d=>d.code),['LOCAL_ONLY','DUP_NAME','DUP_MEDIA','DUP_METADATA']);});
+test('cannot export local image URI',()=>assert.throws(()=>exportCore(valid,'sample.png')));
+test('export preserves valid metadata and public URI',()=>{const r=exportCore(valid,'ipfs://example');assert.equal(r.image,'ipfs://example');assert.equal(r.attributes[0].value,'Demo');});
+test('remote URI warning only',()=>assert.equal(validateMetadata({...valid,image:'https://example.com/a.png'}).filter(d=>d.severity==='error').length,0));
