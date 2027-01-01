@@ -1,5 +1,9 @@
 # FrogVu Asset Studio
 
+[![GitHub Actions CI](https://github.com/FrogVu/frogvu-asset-studio/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/FrogVu/frogvu-asset-studio/actions/workflows/test.yml)
+
+[Official FrogVu website](https://frogvu.com/) · [Download v0.2.0 preview](https://github.com/FrogVu/frogvu-asset-studio/releases/tag/v0.2.0) · [Development roadmap](https://github.com/FrogVu/frogvu-asset-studio/issues/1) · [FrogVu project directory](https://github.com/FrogVu/ForexfactoryVietnam)
+
 **Catch incomplete or duplicate NFT metadata before publication.** A local-first, dependency-free browser preflight tool for Solana and Metaplex Core creators. Built as a developer tooling prototype for the 2027 Build Station Winter Challenge.
 
 ## What it does
