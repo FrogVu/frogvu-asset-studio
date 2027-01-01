@@ -1,0 +1,242 @@
+{
+  "notice": "12 synthetic metadata records; 8 procedurally generated PNGs. No real creator artwork, wallets, tokens, or asset data.",
+  "entries": [
+    {
+      "name": "fixture-01.json",
+      "content": {
+        "name": "Synthetic shape 01",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-01.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "1"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-01.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-02.json",
+      "content": {
+        "name": "Synthetic shape 02",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-02.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "2"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-02.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-03.json",
+      "content": {
+        "name": "Synthetic shape 03",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-03.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "3"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-03.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-04.json",
+      "content": {
+        "name": "Synthetic shape 04",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-04.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "4"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-04.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-05.json",
+      "content": {
+        "name": "Synthetic shape 05",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-05.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "5"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-05.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-06.json",
+      "content": {
+        "name": "Synthetic shape 06",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-06.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "6"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-06.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-07.json",
+      "content": {
+        "name": "Synthetic shape 07",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-07.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "7"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-07.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "fixture-08.json",
+      "content": {
+        "name": "Synthetic shape 08",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-08.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "8"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-08.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "qa-09-duplicate.json",
+      "content": {
+        "name": "Synthetic shape 01",
+        "description": "Procedurally generated geometric QA fixture; not a released NFT.",
+        "image": "fixture-01.png",
+        "attributes": [
+          {
+            "trait_type": "Shape index",
+            "value": "1"
+          }
+        ],
+        "properties": {
+          "category": "image",
+          "files": [
+            {
+              "uri": "fixture-01.png",
+              "type": "image/png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "qa-10-missing.json",
+      "content": {
+        "name": "Missing media fixture",
+        "description": "Intentional error.",
+        "image": "missing.png"
+      }
+    },
+    {
+      "name": "qa-11-malformed.json",
+      "content": "{bad json"
+    },
+    {
+      "name": "qa-12-remote.json",
+      "content": {
+        "name": "Remote URI fixture",
+        "description": "Not fetched; documentation-only example.",
+        "image": "https://example.com/image.png"
+      }
+    }
+  ],
+  "media": [
+    "fixture-01.png",
+    "fixture-02.png",
+    "fixture-03.png",
+    "fixture-04.png",
+    "fixture-05.png",
+    "fixture-06.png",
+    "fixture-07.png",
+    "fixture-08.png"
+  ]
+}
