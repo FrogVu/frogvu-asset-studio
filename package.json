@@ -1,0 +1,1 @@
+{"name":"frogvu-asset-studio","version":"0.2.0","private":true,"description":"Local-first NFT metadata/media preflight and integrity snapshots for Solana creators","type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test tests/*.test.mjs","check":"node --check app.mjs && node --check validator.mjs && node --check rpc.mjs","start":"python3 -m http.server 8080"}}

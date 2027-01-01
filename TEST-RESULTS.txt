@@ -1,0 +1,6 @@
+Release: 0.2.0 (public fixture build)
+Node 24 local validation: npm run check passed; npm test 21/21 passed.
+Fixture audit: total 12; passed 0; warnings 10; errors 2 (intended missing media and malformed JSON). 8 synthetic PNGs.
+Browser visual QA pending (development runtime lacks executable browser binary).
+Official public Solana devnet Core program check: HTTP 200, executable=true at slot 539440279. See DEVNET-EVIDENCE.json. Not NFT verification.
+Local static HTTP: 7/7 returned HTTP 200.
